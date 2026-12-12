@@ -197,6 +197,6 @@ These insights can help management optimize sales strategies, improve inventory 
 
 ## 👨‍💻 Author
 
-**Sachin Singh**
+**Harshada Bhavsar**
 
 Power BI Data Visualization & Storytelling Project
